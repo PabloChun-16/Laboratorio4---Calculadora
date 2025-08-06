@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Básica</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Calculadora Básica</h1>
+    </header>
+
+     <div class="wrapper">
+    <main>
+    <section class="calculadora">
+        <label for="num1">Número 1:</label>
+        <input type="number" id="num1" placeholder="Ingrese un número">
+
+        <label for="num2">Número 2:</label>
+        <input type="number" id="num2" placeholder="Ingrese otro número">
+
+        <div class="botones-operaciones">
+            <button onclick="sumar()">+</button>
+            <button onclick="restar()">−</button>
+            <button onclick="multiplicar()">×</button>
+            <button onclick="dividir()">÷</button>
+        </div>
+
+        <p id="resultadoCalculadora">Resultado: </p>
+            </section>
+        </main>
+
+
+    <footer>
+        <p> Calculadora Básica - Pablo Chun</p>
+    </footer>
+    </div>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
